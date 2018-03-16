@@ -1,0 +1,1 @@
+Don't mix up, Ethereum uses Keccak, not SHA3. See this [link](https://ethereum.stackexchange.com/questions/559/why-arent-solidity-sha3-hashes-not-matching-what-other-sha3-libraries-produce)
